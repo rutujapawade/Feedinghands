@@ -9,7 +9,9 @@ const listingController = require("../controllers/listings.js");
 const multer = require("multer");
 const {storage} = require("../cloudConfig.js");
 const upload = multer({storage});
-const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
+// const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
+const Stripe = require("stripe");
+const stripe = Stripe(process.env.STRIPE_SECRET_KEY);
 
 const validateListing = (req, res, next) =>{
     let {error} = listingSchema.validate(req.body);
@@ -82,5 +84,14 @@ router.get('/:id/success', async (req, res) => {
     req.flash('success', 'Payment successful! Thank you for your purchase.');
     res.redirect(`/listings/${req.params.id}`);
 });
+
+router.get("/listings/:id", async (req, res) => {
+    // const listing = await Listing.findById(id).populate("owner");
+    // Route file mein aisa hona chahiye:
+const listing = await Listing.findById(req.params.id).populate('owner');
+    // const listing = await Listing.findById(req.params.id).populate("owner"); // <--- ".populate('owner')" lagaiye!
+    res.render("listings/show", { listing });
+});
+
 
 module.exports = router;

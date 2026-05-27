@@ -1,13 +1,18 @@
 {
+  "engines": {
+    "node": "22.14.0"
+  },
+
   "name": "feedinghands",
   "version": "1.0.0",
-  "description": "",
+  "description": "🥗 FeedingHands - Digital Platform for Food Redistribution",
   "license": "ISC",
   "author": "Purva Jadhav",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"nodemon app.js"
   },
   "dependencies": {
     "axios": "^1.8.1",
@@ -17,11 +22,12 @@
     "dotenv": "^16.4.7",
     "ejs": "^3.1.10",
     "ejs-mate": "^4.0.0",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "express-session": "^1.18.1",
     "joi": "^17.13.3",
     "method-override": "^3.0.0",
-    "mongoose": "^8.11.0",
+    "mongodb": "^7.2.0",
+    "mongoose": "^8.24.0",
     "multer": "^1.4.5-lts.1",
     "multer-storage-cloudinary": "^4.0.0",
     "node-fetch": "^3.3.2",
@@ -31,5 +37,14 @@
     "passport-local": "^1.0.0",
     "passport-local-mongoose": "^8.0.0",
     "stripe": "^17.7.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PurvaSJadhav/FeedingHands.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/PurvaSJadhav/FeedingHands/issues"
+  },
+  "homepage": "https://github.com/PurvaSJadhav/FeedingHands#readme"
 }
