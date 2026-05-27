@@ -62,13 +62,8 @@ NGOs or individuals visit the store at the designated time, swipe to confirm, an
 4️⃣ Impact the Community 🤝
 Prevent food waste while making a difference in people’s lives!
 
-## 👥 Team HackXplore
-
-Sahil Jadhav
-
-Purva Jadhav
-
-Prerana Biradar
+##  Author
+Rutuja pawade
 
 ## 📢 Why FeedingHands Matters
 
@@ -76,6 +71,6 @@ Prerana Biradar
 
 ## About
 
-🤝 Visit our site on: https://feedinghands-7dt1.onrender.com
+🤝 Visit our site on: https://feedinghands-ig8u.onrender.com
 
 made with love <3
